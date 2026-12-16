@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+         <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+</head>
+<body>
+    <!-- Top Contact Bar -->
+<div class="bg-white border-b border-gray-100 py-2 px-4 sm:px-6 lg:px-20 text-[11px] sm:text-xs text-gray-600 mb-[100px]">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+
+    <div class="flex flex-wrap items-center gap-4">
+
+      <div class="flex items-center gap-1">
+        <!-- location icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-3 w-3 text-orange-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+        </svg>
+        <span>Rajkot, Gujarat, India</span>
+      </div>
+
+      <div class="flex items-center gap-1 border-l pl-4 border-gray-300">
+        <!-- mail -->
+        <a href="mailto:jjpatelandco@gmail.com" class="hover:text-orange-600">
+          jjpatelandco@gmail.com
+        </a>
+      </div>
+
+      <div class="flex items-center gap-1 border-l pl-4 border-gray-300">
+        <!-- phone -->
+        <span>+(91) 97241 40097</span>
+      </div>
+    </div>
+    <div class="flex items-center gap-4 border-l pl-4 border-gray-300">
+      <a href="#" class="hover:text-orange-600"><i class="fa fa-phone"></i></a>
+      <a href="#" class="hover:text-green-500"><i class="fa fa-whatsapp"></i></a>
+      <a href="#" class="hover:text-blue-600"><i class="fa fa-facebook"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="fixed top-[36px] left-0 w-full z-50 bg-white shadow-sm border-b-4 border-orange-600">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
+
+    <!-- Logo -->
+    <img src="/src/logo (3).png" class="h-16 w-auto">
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:flex gap-8 items-center">
+
+      <a href="/home.html" class="text-gray-500 hover:text-red-600">Home</a>
+
+      <!-- Services Dropdown -->
+      <div class="relative group">
+        <button class="text-gray-500 hover:text-red-600">Services</button>
+
+        <div class="absolute left-0 top-full w-56 bg-white shadow-lg border z-[9999]
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200">
+          <div class="h-2"></div>
+
+          <ul class="text-gray-600">
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/trademar.html">Trademark</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/copyright.html">Copyright</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/patent.html">Patent</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/design-patient.html">Design Patent</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/iso.html">ISO</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/ce.html">CE</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/isi.html">ISI</a></li>
+            <li class="px-5 py-3 border-b hover:bg-gray-100"><a href="/services/fssai.html">FSSAI</a></li>
+            <li class="px-5 py-3 hover:bg-gray-100"><a href="/services/barcode.html">Barcode</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <a href="/valuableclinet.html" class="text-gray-500 hover:text-red-600">Clients</a>
+      <a href="/aboutus.html" class="text-gray-500 hover:text-red-600">About</a>
+      <a href="/contactus.html" class="text-gray-500 hover:text-red-600">Contact</a>
+    </div>
+
+    <!-- Mobile Icon -->
+    <div class="md:hidden text-2xl cursor-pointer" id="menuBtn">
+      <i class="ri-menu-line"></i>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+
+    <a href="/home.html" class="block px-6 py-3 border-b">Home</a>
+
+    <!-- Mobile Services -->
+    <div>
+      <button id="serviceToggle" class="w-full text-left px-6 py-3 border-b flex justify-between items-center">
+        Services
+        <i class="ri-arrow-down-s-line"></i>
+      </button>
+
+      <div id="serviceMenu" class="hidden bg-gray-50">
+        <a href="/services/trademar.html" class="block px-8 py-2">Trademark</a>
+        <a href="/services/copyright.html" class="block px-8 py-2">Copyright</a>
+        <a href="/services/patent.html" class="block px-8 py-2">Patent</a>
+        <a href="/services/design-patient.html" class="block px-8 py-2">Design Patent</a>
+        <a href="/services/iso.html" class="block px-8 py-2">ISO</a>
+        <a href="/services/ce.html" class="block px-8 py-2">CE</a>
+        <a href="/services/isi.html" class="block px-8 py-2">ISI</a>
+        <a href="/services/fssai.html" class="block px-8 py-2">FSSAI</a>
+        <a href="/services/barcode.html" class="block px-8 py-2">Barcode</a>
+      </div>
+    </div>
+
+    <a href="/valuableclinet.html" class="block px-6 py-3 border-b">Clients</a>
+    <a href="/aboutus.html" class="block px-6 py-3 border-b">About</a>
+    <a href="/contactus.html" class="block px-6 py-3">Contact</a>
+
+  </div>
+</nav>
+
+<!-- JS -->
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", () => {
+  mobileMenu.classList.toggle("hidden");
+});
+
+// Services toggle
+const serviceToggle = document.getElementById("serviceToggle");
+const serviceMenu = document.getElementById("serviceMenu");
+
+serviceToggle.addEventListener("click", () => {
+  serviceMenu.classList.toggle("hidden");
+});
+</script>
+</body>
+</html>
